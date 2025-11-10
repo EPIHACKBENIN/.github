@@ -25,4 +25,4 @@ Que vous soyez débutant ou expert, EPIHACK vous accueille pour apprendre, progr
 
 ---
 
-**Flag** : `CODE_SECRET{W3lc0m3_T0_EP1H4CK_B3N1N}`
+**Flag** : `CODE_SECRET{W3LC0M3_T0_EP1H4CK_B3N1N}`
